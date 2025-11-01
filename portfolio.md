@@ -5,8 +5,9 @@ Name: Christian Rafael
 Major: Computer Programming
 
 ## Skills
-- Programming: Basic
-- Git: Learning
+- Programming: C++, JavaScript
+- Git: Advanced
+- Database: SQL
 
 ## Projects
 - Project 1: TBD
